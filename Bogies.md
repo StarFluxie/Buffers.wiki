@@ -20,6 +20,12 @@ Yellow means that some of the bogies in that category are compatible.
 ## All gauge track bogies
 
 ## Narrow gauge track bogies
+**Narrow Standard**
+![Narrow Standard](https://github.com/StarFluxie/Images-archive/assets/140427286/6f680c21-8c59-42c7-8dbb-cd877921dd3b)
+
+**Narrow Standard Scotch Yoke** you can switch to it from standard bogie by right clicking on the rail under bogie with empty hand.
+![Narrow Scotch Yoke](https://github.com/StarFluxie/Images-archive/assets/140427286/bc239689-238e-4c19-8199-944db89b7635)
+![Narrow Double Scotch Yoke](https://github.com/StarFluxie/Images-archive/assets/140427286/ec581bd9-974b-4415-8243-f828961811bb)
 
 ## Wide gauge track bogies
 
