@@ -1,8 +1,10 @@
 # Bogie Menu
 Menu służące do wybieranie różnych wersji wózków.
-Trzymając train casing w głównej ręce przytrzymaj przycisk od Focus Schematic Overlay, podstawowy to ALT.
-następnie wybierz kategorie klikając lewym przyciskiem myszy oraz
+Żeby z niego skorzystać trzymając train casing w głównej ręce przytrzymaj przycisk od Focus Schematic Overlay, podstawowo jest to ALT
+następnie wybierz kategorie oraz wózek klikając lewym przyciskiem myszy na daną ikone.
 
 **TEST** 
 
 ![](https://private-user-images.githubusercontent.com/140427286/293520382-5f2ad4f1-c6d6-42e9-bb49-8a1ec59ee69f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDQwNTExOTAsIm5iZiI6MTcwNDA1MDg5MCwicGF0aCI6Ii8xNDA0MjcyODYvMjkzNTIwMzgyLTVmMmFkNGYxLWM2ZDYtNDJlOS1iYjQ5LThhMWVjNTllZTY5Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjMxMjMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDIzMTIzMVQxOTI4MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xOTA5MGQwODhmMGQwMzdiMzRiMjI4ZmVjNjkxY2E0YjdjZjY2Nzk2MThkZGQzMDk3ZjkyN2U0YzBmNDU1Y2MwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.7g2G8-1_EZ70hnWkED33MHDj9_uX0S76iWC5-Khi00o)
+
+![TESt](https://github.com/StarFluxie/Images-archive/assets/140427286/5f2ad4f1-c6d6-42e9-bb49-8a1ec59ee69f)
