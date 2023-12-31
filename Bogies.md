@@ -1,4 +1,4 @@
-## Bogie Menu
+# Bogie Menu
 Menu used to select bogies, to access it hold the button that is used for Focus Schematic Overlay (assigned primary to the left **ALT** button) while having **Train Casing** in the main hand.
 
 ![Bogie Menu ver. 1.5](https://github.com/StarFluxie/Images-archive/assets/140427286/8d4b6598-45c7-4492-a432-e2391ea820cf)
@@ -19,16 +19,23 @@ Yellow means that some of the bogies in that category are compatible.
 
 ## All gauge track bogies
 
-## Narrow gauge track bogies
-**Narrow Standard** (its in Standard Style category)
+# Narrow gauge track bogies
+**Narrow Standard Bogie** (its in Standard Style category)
 ![Narrow Standard](https://github.com/StarFluxie/Images-archive/assets/140427286/6f680c21-8c59-42c7-8dbb-cd877921dd3b)
 
-**Narrow Standard Scotch Yoke** you can switch to it from standard bogie by right clicking on the rail under bogie with empty hand.
+**Narrow Standard Scotch Yoke Bogie** you can switch to it from standard bogie by right clicking on the rail under bogie with empty hand.
 ![Narrow Scotch Yoke](https://github.com/StarFluxie/Images-archive/assets/140427286/bc239689-238e-4c19-8199-944db89b7635)
 
-**Narrow Double Scotch Yoke** (its in Standard Style category)
+**Narrow Double Scotch Yoke Bogie** (its in Standard Style category)
 ![Narrow Double Scotch Yoke](https://github.com/StarFluxie/Images-archive/assets/140427286/ec581bd9-974b-4415-8243-f828961811bb)
 
-## Wide gauge track bogies
+# Wide gauge track bogies
+ ## **Standard Style Category**
+***
+**Wide Standard Bogie** 
+![Wide Standard](https://github.com/StarFluxie/Images-archive/assets/140427286/6ce70b19-89cd-4e06-94ec-8e60fee5c7f3)
+![Wide Standard Scotch Yoke](https://github.com/StarFluxie/Images-archive/assets/140427286/efd52976-8a8a-458a-99bb-59f2326a3a9d)
+![Comically Large](https://github.com/StarFluxie/Images-archive/assets/140427286/81a34418-3364-456e-ad07-45ef4b7a6278)
+
 
 ## Standard gauge track bogies 
